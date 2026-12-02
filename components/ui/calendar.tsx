@@ -35,6 +35,10 @@ function Calendar({
         className
       )}
       captionLayout={captionLayout}
+      // react-day-picker begrenzt das Jahres-Dropdown sonst auf das aktuelle Jahr
+      // (Ende) bzw. 100 Jahre zurück (Start). Hier großzügig erweitert.
+      startMonth={new Date(1900, 0)}
+      endMonth={new Date(2200, 11)}
       formatters={{
         formatMonthDropdown: (date) =>
           date.toLocaleString("default", { month: "short" }),
