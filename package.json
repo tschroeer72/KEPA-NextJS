@@ -93,7 +93,7 @@
     "serialize-javascript": "^7.1.4",
     "effect": "^3.22.1",
     "postcss": "^8.5.23",
-    "minimatch": "^11.0.10",
+    "minimatch": "^11.0.31",
     "dompurify": "^3.5.0",
     "test-exclude": { "glob": "^14.0.6" },
     "@jest/reporters": { "glob": "^14.0.6" },
